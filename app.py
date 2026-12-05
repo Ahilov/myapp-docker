@@ -6,7 +6,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(200)
         self.send_header('Content-type', 'text/html; charset=utf-8')
         self.end_headers()
-        self.wfile.write(b"<h1>Hello from CD PIPELINE!</h1>")
+        self.wfile.write(b"<h1>Hello from REAL CD!</h1>")
         self.wfile.write(b"<p>SSL and Reverse Proxy are working perfectly!</p>")
 
 if __name__ == '__main__':
