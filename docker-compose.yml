@@ -1,6 +1,6 @@
 services:
   app:
-    build: .
+    image: ahilov/my-python-app:latest  # <-- Замени на свой ник!
     container_name: my-python-app
     ports:
       - "8000:8000"
